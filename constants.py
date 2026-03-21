@@ -18,3 +18,5 @@ class Endpoint:
     PATCH_USER_DATA = "/api/auth/user"
     
     GET_USER_ORDERS = "/api/orders"
+    
+    GET_INGREDIENTS = "/api/ingredients"
